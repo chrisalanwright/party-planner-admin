@@ -160,7 +160,7 @@ function GuestList() {
 
   return $ul;
 }
-
+//New party form
 function NewPartyForm() {
   let $form = document.createElement("form");
   $form.innerHTML = `
