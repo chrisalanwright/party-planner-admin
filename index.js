@@ -57,6 +57,7 @@ async function getGuests() {
   }
 }
 
+//Create party function
 async function createParty(party) {
   try {
     await fetch(API + "/events", {
@@ -72,6 +73,7 @@ async function createParty(party) {
   }
 }
 
+//Delete party function
 async function deleteParty(id) {
   try {
     await fetch(API + "/events/" + id, {
